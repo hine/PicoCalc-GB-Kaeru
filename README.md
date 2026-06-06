@@ -1,5 +1,18 @@
 # PicoCalc-GB-Kaeru
 
+> [!WARNING]
+> **This repository is no longer maintained.**
+> Development has moved to the successor project:
+> **[hine/RP2350-GB-Kaeru](https://github.com/hine/RP2350-GB-Kaeru)**
+>
+> ---
+>
+> **このリポジトリはアーカイブされており、今後更新されません。**
+> 開発は後継プロジェクトに引き継がれました：
+> **[hine/RP2350-GB-Kaeru](https://github.com/hine/RP2350-GB-Kaeru)**
+
+---
+
 Game Boy emulator for [ClockworkPi PicoCalc](https://www.clockworkpi.com/picocalc), running on the RP2350A.
 
 The name comes from the game it was built for: *For the Frog the Bell Tolls* (カエルの為に鐘は鳴る).
